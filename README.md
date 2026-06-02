@@ -1,19 +1,4 @@
-# ASO & App Marketing Skills
-
-
-<a href="https://www.app-talks.com">
-  <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/b5872442-99f9-4e66-8667-96eb03e55f98" />
-</a>
-<div align="center">
-<p align="center">
-  <a href="https://x.com/app-talks">
-    <img src="https://img.shields.io/badge/Follow on X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Follow on X" />
-  </a>
-  <a href="https://www.linkedin.com/in/erencanarica/">
-    <img src="https://img.shields.io/badge/Follow on LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Follow on LinkedIn" />
-  </a>
-  </p>
-</div>
+# app-talks — ASO & App Marketing Skills
 
 AI agent skills for App Store Optimization (ASO) and mobile app marketing. Built for indie developers, app marketers, and growth teams who want **Cursor**, **Claude Code**, or any [Agent Skills](https://agentskills.io)-compatible AI assistant to help with keyword research, metadata optimization, competitor analysis, market intelligence, and app growth.
 
@@ -29,11 +14,11 @@ Each skill contains battle-tested frameworks, scoring rubrics, and output templa
 
 ## Quick Start
 
-**Cursor** — Settings (Cmd+Shift+J) → Rules → Add Rule → Remote Rule (Github) → paste `https://github.com/eronred/aso-skills`
+**Cursor** — Settings (Cmd+Shift+J) → Rules → Add Rule → Remote Rule (Github) → paste `https://github.com/blacksn103/aso-claude-skill`
 
-**Claude Code** — `npx skills add eronred/aso-skills`
+**Claude Code** — `npx skills add blacksn103/aso-claude-skill`
 
-**Manual** — `git clone https://github.com/eronred/aso-skills.git && cp -r aso-skills/skills/* .cursor/skills/`
+**Manual** — `git clone https://github.com/blacksn103/aso-claude-skill.git && cp -r aso-skills/skills/* .cursor/skills/`
 
 Then ask your agent:
 
@@ -165,7 +150,7 @@ Skills reference each other — `aso-audit` might suggest running `keyword-resea
 
 | Method | Command |
 |--------|---------|
-| GitHub Import | Settings → Rules → Add Rule → Remote Rule → `https://github.com/eronred/aso-skills` |
+| GitHub Import | Settings → Rules → Add Rule → Remote Rule → `https://github.com/blacksn103/aso-claude-skill` |
 | Project-level | `cp -r aso-skills/skills/* .cursor/skills/` |
 | Global | `cp -r aso-skills/skills/* ~/.cursor/skills/` |
 
@@ -173,14 +158,14 @@ Skills reference each other — `aso-audit` might suggest running `keyword-resea
 
 | Method | Command |
 |--------|---------|
-| CLI | `npx skills add eronred/aso-skills` |
-| Specific skills | `npx skills add eronred/aso-skills --skill aso-audit keyword-research` |
+| CLI | `npx skills add blacksn103/aso-claude-skill` |
+| Specific skills | `npx skills add blacksn103/aso-claude-skill --skill aso-audit keyword-research` |
 | Manual | `cp -r aso-skills/skills/* .claude/skills/` |
 
 ### Any Agent
 
 ```bash
-git submodule add https://github.com/eronred/aso-skills.git .agents/aso-skills
+git submodule add https://github.com/blacksn103/aso-claude-skill.git .agents/aso-skills
 ```
 
 Works with any tool that supports the [Agent Skills](https://agentskills.io) standard (`.agents/skills/`, `.cursor/skills/`, `.claude/skills/`, `.codex/skills/`).
