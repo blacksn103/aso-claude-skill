@@ -86,9 +86,9 @@ curl -H "Authorization: Bearer $JWT_TOKEN" \
 - `/v1/apps/{id}/customerReviewResponses` — Respond to reviews
 - `/v1/apps/{id}/appAvailabilities` — Country availability
 
-## When to Use App Store Connect vs Appeeky
+## When to Use App Store Connect vs app-talks
 
-| Need | App Store Connect | Appeeky Connect | Appeeky |
+| Need | App Store Connect | app-talks Connect | app-talks |
 |------|------------------|----------------|---------|
 | Your app's exact download numbers | ✓ (official) | ✓ (synced daily) | Estimates |
 | Your app's exact revenue | ✓ (official) | ✓ (synced daily) | Estimates |
@@ -102,4 +102,4 @@ curl -H "Authorization: Bearer $JWT_TOKEN" \
 | ASO audit | ✗ | ✗ | ✓ |
 | Market intelligence | Limited | ✗ | ✓ |
 
-**Appeeky Connect** = connect your ASC API key once in [appeeky.com → Settings → Integrations](https://appeeky.com). Data syncs nightly and is then accessible via the Appeeky API without repeated ASC auth. See [appeeky-connect.md](appeeky-connect.md) and the `asc-metrics` skill.
+**app-talks Connect** = connect your ASC API key once in [app-talks.com → Settings → Integrations](https://app-talks.com). Data syncs nightly and is then accessible via the app-talks API without repeated ASC auth. See [app-talks-connect.md](app-talks-connect.md) and the `asc-metrics` skill.

@@ -1,12 +1,12 @@
 # ASO & App Marketing Skills
 
 
-<a href="https://www.appeeky.com">
+<a href="https://www.app-talks.com">
   <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/b5872442-99f9-4e66-8667-96eb03e55f98" />
 </a>
 <div align="center">
 <p align="center">
-  <a href="https://x.com/appeeky">
+  <a href="https://x.com/app-talks">
     <img src="https://img.shields.io/badge/Follow on X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Follow on X" />
   </a>
   <a href="https://www.linkedin.com/in/erencanarica/">
@@ -17,15 +17,15 @@
 
 AI agent skills for App Store Optimization (ASO) and mobile app marketing. Built for indie developers, app marketers, and growth teams who want **Cursor**, **Claude Code**, or any [Agent Skills](https://agentskills.io)-compatible AI assistant to help with keyword research, metadata optimization, competitor analysis, market intelligence, and app growth.
 
-Powered by real App Store data via the [Appeeky API](https://docs.appeeky.com).
+Powered by real App Store data via the [app-talks API](https://docs.app-talks.com).
 
-A web version is also available, powered by AI chats and our MCP: [Appeeky Web](https://appeeky.com).
+A web version is also available, powered by AI chats and our MCP: [app-talks Web](https://app-talks.com).
 
 ## Why This Exists
 
 Most ASO knowledge lives in blog posts, courses, and expensive consultants. We packaged it into skills that any AI agent can use — so you get expert-level ASO guidance directly in your IDE.
 
-Each skill contains battle-tested frameworks, scoring rubrics, and output templates. The agent reads the skill, pulls real data from the App Store (via Appeeky), and gives you actionable recommendations — not generic advice.
+Each skill contains battle-tested frameworks, scoring rubrics, and output templates. The agent reads the skill, pulls real data from the App Store (via app-talks), and gives you actionable recommendations — not generic advice.
 
 ## Quick Start
 
@@ -120,7 +120,7 @@ Or invoke directly: `/aso-audit`, `/keyword-research`, `/metadata-optimization`,
 | [`app-analytics`](skills/app-analytics) | Event tracking plan, dashboard setup, KPI framework with category benchmarks |
 | [`attribution-setup`](skills/attribution-setup) | SKAdNetwork 4 / AdAttributionKit / MMP setup — conversion-value schema design, deep link debug playbook |
 | [`ab-test-store-listing`](skills/ab-test-store-listing) | Hypothesis → variant design → sample size → interpretation for App Store A/B tests |
-| [`asc-metrics`](skills/asc-metrics) | Analyze your exact App Store Connect data (downloads, revenue, subscriptions, countries) via Appeeky Connect |
+| [`asc-metrics`](skills/asc-metrics) | Analyze your exact App Store Connect data (downloads, revenue, subscriptions, countries) via app-talks Connect |
 | [`crash-analytics`](skills/crash-analytics) | Crashlytics setup, crash triage framework (P0–P3), symbolication, phased release strategy, rating recovery |
 
 ### Market Intelligence
@@ -152,7 +152,7 @@ You: "Run an ASO audit for Headspace"
 
 Agent:
   1. Reads aso-audit/SKILL.md (framework, scoring rubric, output template)
-  2. Calls Appeeky API → fetches metadata, keywords, ratings, competitors
+  2. Calls app-talks API → fetches metadata, keywords, ratings, competitors
   3. Scores each factor (title: 8/10, subtitle: 6/10, keywords: 4/10...)
   4. Returns: ASO Score Card + Quick Wins + High-Impact Changes + Strategic Recs
 ```
@@ -185,28 +185,28 @@ git submodule add https://github.com/eronred/aso-skills.git .agents/aso-skills
 
 Works with any tool that supports the [Agent Skills](https://agentskills.io) standard (`.agents/skills/`, `.cursor/skills/`, `.claude/skills/`, `.codex/skills/`).
 
-## Appeeky Integration
+## app-talks Integration
 
-Skills work standalone with general ASO knowledge. Connect [Appeeky](https://docs.appeeky.com/mcp) for real-time App Store data:
+Skills work standalone with general ASO knowledge. Connect [app-talks](https://docs.app-talks.com/mcp) for real-time App Store data:
 
 ```json
 {
   "mcpServers": {
-    "appeeky": {
-      "url": "https://mcp.appeeky.com/mcp",
+    "app-talks": {
+      "url": "https://mcp.app-talks.com/mcp",
       "headers": { "Authorization": "Bearer apk_your_key_here" }
     }
   }
 }
 ```
 
-With Appeeky connected, skills can pull live keyword rankings, competitor metadata, download estimates, trending keywords, and featured apps.
+With app-talks connected, skills can pull live keyword rankings, competitor metadata, download estimates, trending keywords, and featured apps.
 
-### Appeeky Connect — First-Party ASC Data
+### app-talks Connect — First-Party ASC Data
 
-The `asc-metrics` skill uses **Appeeky Connect**, a new integration that syncs your exact App Store Connect data (downloads, revenue, subscriptions, trials, IAP, and country breakdowns) into Appeeky nightly.
+The `asc-metrics` skill uses **app-talks Connect**, a new integration that syncs your exact App Store Connect data (downloads, revenue, subscriptions, trials, IAP, and country breakdowns) into app-talks nightly.
 
-Connect once at [appeeky.com → Settings → Integrations](https://appeeky.com) and then ask:
+Connect once at [app-talks.com → Settings → Integrations](https://app-talks.com) and then ask:
 
 ```
 "How are my downloads trending this month?"
@@ -214,7 +214,7 @@ Connect once at [appeeky.com → Settings → Integrations](https://appeeky.com)
 "Compare this month's subscriptions to last month"
 ```
 
-Requires Indie plan( coffee price: $8/month) or higher. See [tools/integrations/appeeky-connect.md](tools/integrations/appeeky-connect.md) for the full API reference.
+Requires Indie plan( coffee price: $8/month) or higher. See [tools/integrations/app-talks-connect.md](tools/integrations/app-talks-connect.md) for the full API reference.
 
 See [tools/REGISTRY.md](tools/REGISTRY.md) for the full capability matrix.
 

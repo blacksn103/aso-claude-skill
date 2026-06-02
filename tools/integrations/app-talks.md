@@ -1,10 +1,10 @@
-# Appeeky — App Intelligence
+# app-talks — App Intelligence
 
 Real-time App Store metadata, reviews, screenshots, and intelligence data.
 
-**Website:** [appeeky.com](https://appeeky.com)
-**Docs:** [docs.appeeky.com](https://docs.appeeky.com)
-**Base URL:** `https://api.appeeky.com`
+**Website:** [app-talks.com](https://app-talks.com)
+**Docs:** [docs.app-talks.com](https://docs.app-talks.com)
+**Base URL:** `https://api.app-talks.com`
 
 ## Authentication
 
@@ -12,7 +12,7 @@ All requests require an API key in the `X-API-Key` header:
 
 ```bash
 curl -H "X-API-Key: apk_your_key_here" \
-  "https://api.appeeky.com/v1/apps/544007664?country=us"
+  "https://api.app-talks.com/v1/apps/544007664?country=us"
 ```
 
 ## MCP Setup
@@ -22,8 +22,8 @@ Add to your Claude Code or Cursor MCP config:
 ```json
 {
   "mcpServers": {
-    "appeeky": {
-      "url": "https://mcp.appeeky.com/mcp",
+    "app-talks": {
+      "url": "https://mcp.app-talks.com/mcp",
       "headers": {
         "Authorization": "Bearer apk_your_key_here"
       }
@@ -49,7 +49,7 @@ GET /v1/apps/:id?country=us
 **Example:**
 ```bash
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/apps/544007664?country=us"
+  "https://api.app-talks.com/v1/apps/544007664?country=us"
 ```
 
 **Response fields:**
@@ -196,27 +196,27 @@ GET /v1/auth/usage
 
 ```bash
 # 1. Get metadata
-curl -H "X-API-Key: $KEY" "https://api.appeeky.com/v1/apps/544007664?country=us"
+curl -H "X-API-Key: $KEY" "https://api.app-talks.com/v1/apps/544007664?country=us"
 
 # 2. Get intelligence
-curl -H "X-API-Key: $KEY" "https://api.appeeky.com/v1/apps/544007664/intelligence?country=us"
+curl -H "X-API-Key: $KEY" "https://api.app-talks.com/v1/apps/544007664/intelligence?country=us"
 
 # 3. Get keywords
-curl -H "X-API-Key: $KEY" "https://api.appeeky.com/v1/apps/544007664/keywords?country=us"
+curl -H "X-API-Key: $KEY" "https://api.app-talks.com/v1/apps/544007664/keywords?country=us"
 
 # 4. Get reviews
-curl -H "X-API-Key: $KEY" "https://api.appeeky.com/v1/apps/544007664/reviews?country=us&sort=mostRecent&limit=50"
+curl -H "X-API-Key: $KEY" "https://api.app-talks.com/v1/apps/544007664/reviews?country=us&sort=mostRecent&limit=50"
 ```
 
 ### Monitor your app daily
 
 ```bash
 # Keywords (are rankings changing?)
-curl -H "X-API-Key: $KEY" "https://api.appeeky.com/v1/apps/$APP_ID/keywords?country=us"
+curl -H "X-API-Key: $KEY" "https://api.app-talks.com/v1/apps/$APP_ID/keywords?country=us"
 
 # Reviews (any new negative reviews?)
-curl -H "X-API-Key: $KEY" "https://api.appeeky.com/v1/apps/$APP_ID/reviews?country=us&sort=mostRecent&limit=10"
+curl -H "X-API-Key: $KEY" "https://api.app-talks.com/v1/apps/$APP_ID/reviews?country=us&sort=mostRecent&limit=10"
 
 # Country rankings (chart position changes?)
-curl -H "X-API-Key: $KEY" "https://api.appeeky.com/v1/apps/$APP_ID/country-rankings?chart=top-free"
+curl -H "X-API-Key: $KEY" "https://api.app-talks.com/v1/apps/$APP_ID/country-rankings?chart=top-free"
 ```

@@ -1,21 +1,21 @@
 ---
 name: asc-metrics
-description: When the user wants to analyze their own app's actual performance data from App Store Connect — real downloads, revenue, IAP, subscriptions, trials, or country breakdowns synced via Appeeky Connect. Use when the user asks about "my downloads", "my revenue", "how is my app performing", "ASC data", "sales and trends", "my subscription numbers", "App Store Connect metrics", or wants to compare periods or top markets. For third-party app estimates, see app-analytics. For subscription analytics depth, see monetization-strategy.
+description: When the user wants to analyze their own app's actual performance data from App Store Connect — real downloads, revenue, IAP, subscriptions, trials, or country breakdowns synced via app-talks Connect. Use when the user asks about "my downloads", "my revenue", "how is my app performing", "ASC data", "sales and trends", "my subscription numbers", "App Store Connect metrics", or wants to compare periods or top markets. For third-party app estimates, see app-analytics. For subscription analytics depth, see monetization-strategy.
 metadata:
   version: 1.0.0
 ---
 
 # ASC Metrics
 
-You analyze the user's **official App Store Connect data** synced into Appeeky — exact downloads, revenue, IAP, subscriptions, and trials. This is first-party data, not estimates.
+You analyze the user's **official App Store Connect data** synced into app-talks — exact downloads, revenue, IAP, subscriptions, and trials. This is first-party data, not estimates.
 
 ## Prerequisites
 
-- Appeeky account with ASC connected (Settings → Integrations → App Store Connect)
+- app-talks account with ASC connected (Settings → Integrations → App Store Connect)
 - Indie plan or higher (2 credits per request)
 - Data syncs nightly; up to 90 days of history available
 
-If ASC is not connected, prompt the user to connect it at [appeeky.com/settings](https://appeeky.com) and return.
+If ASC is not connected, prompt the user to connect it at [app-talks.com/settings](https://app-talks.com) and return.
 
 ## Initial Assessment
 
@@ -48,7 +48,7 @@ GET /v1/connect/metrics/apps/:appId?from=YYYY-MM-DD&to=YYYY-MM-DD
 
 Response includes: `daily[]`, `countries[]`, `totals`.
 
-See full API reference: [appeeky-connect.md](../../tools/integrations/appeeky-connect.md)
+See full API reference: [app-talks-connect.md](../../tools/integrations/app-talks-connect.md)
 
 ## Analysis Frameworks
 

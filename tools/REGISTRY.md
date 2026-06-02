@@ -2,9 +2,9 @@
 
 Tools and integrations that ASO skills can use for real-time App Store data.
 
-## Appeeky — Primary Integration
+## app-talks — Primary Integration
 
-[Appeeky](https://appeeky.com) provides real-time App Store intelligence via REST API and MCP Server.
+[app-talks](https://app-talks.com) provides real-time App Store intelligence via REST API and MCP Server.
 
 ### Connection Methods
 
@@ -17,42 +17,42 @@ Tools and integrations that ASO skills can use for real-time App Store data.
 
 | Capability | REST API | MCP Tool | Integration Guide |
 |-----------|----------|----------|-------------------|
-| App metadata & lookup | `GET /v1/apps/:id` | `get_app` | [appeeky.md](integrations/appeeky.md) |
-| App intelligence (downloads, revenue) | `GET /v1/apps/:id/intelligence` | `get_app_intelligence` | [appeeky.md](integrations/appeeky.md) |
-| User reviews | `GET /v1/apps/:id/reviews` | `get_app_reviews` | [appeeky.md](integrations/appeeky.md) |
-| App keyword rankings | `GET /v1/apps/:id/keywords` | `get_app_keywords` | [appeeky.md](integrations/appeeky.md) |
-| Keyword rank trends | `GET /v1/apps/:id/keywords/trends` | `get_keyword_trends` | [appeeky.md](integrations/appeeky.md) |
-| Country rankings | `GET /v1/apps/:id/country-rankings` | `get_country_rankings` | [appeeky.md](integrations/appeeky.md) |
-| Screenshots | `GET /v1/apps/:id/screenshots` | — | [appeeky.md](integrations/appeeky.md) |
-| Competitor screenshots | `GET /v1/apps/:id/screenshots/competitors` | — | [appeeky.md](integrations/appeeky.md) |
-| Keyword search volume & difficulty | `GET /v1/keywords/metrics` | `get_keyword_metrics` | [appeeky-keywords.md](integrations/appeeky-keywords.md) |
-| Keyword suggestions | `GET /v1/keywords/suggestions` | `get_keyword_suggestions` | [appeeky-keywords.md](integrations/appeeky-keywords.md) |
-| Keyword rankings | `GET /v1/keywords/ranks` | `get_keyword_ranks` | [appeeky-keywords.md](integrations/appeeky-keywords.md) |
-| Keyword comparison | `GET /v1/keywords/compare` | `compare_keywords` | [appeeky-keywords.md](integrations/appeeky-keywords.md) |
-| Trending keywords | `GET /v1/keywords/trending` | `get_trending_keywords` | [appeeky-keywords.md](integrations/appeeky-keywords.md) |
-| ASO audit | — | `aso_full_audit` | [appeeky-aso.md](integrations/appeeky-aso.md) |
-| Metadata validation | — | `aso_validate_metadata` | [appeeky-aso.md](integrations/appeeky-aso.md) |
-| Metadata suggestions | — | `aso_suggest_metadata` | [appeeky-aso.md](integrations/appeeky-aso.md) |
-| Keyword opportunities | — | `aso_find_opportunities` | [appeeky-aso.md](integrations/appeeky-aso.md) |
-| Competitor ASO report | — | `aso_competitor_report` | [appeeky-aso.md](integrations/appeeky-aso.md) |
-| App search | `GET /v1/search` | `search_apps` | [appeeky.md](integrations/appeeky.md) |
-| Market movers (gainers/losers) | `GET /v1/market/movers` | `get_market_movers` | [appeeky-market.md](integrations/appeeky-market.md) |
-| Market activity feed | `GET /v1/market/activity` | `get_market_activity` | [appeeky-market.md](integrations/appeeky-market.md) |
-| Category charts | `GET /v1/categories/:id/top` | `get_category_top` | [appeeky-market.md](integrations/appeeky-market.md) |
-| Downloads to top | `GET /v1/categories/:id/downloads-to-top` | `get_downloads_to_top` | [appeeky-market.md](integrations/appeeky-market.md) |
-| Featured apps | `GET /v1/featured` | `get_featured_apps` | [appeeky-market.md](integrations/appeeky-market.md) |
-| New releases | `GET /v1/new-releases` | `get_new_releases` | [appeeky-market.md](integrations/appeeky-market.md) |
-| Discovery feed | `GET /v1/discover` | `discover` | [appeeky-market.md](integrations/appeeky-market.md) |
-| New #1 apps | `GET /v1/discover/new-number-1` | `get_new_number_1` | [appeeky-market.md](integrations/appeeky-market.md) |
-| ASC overview metrics | `GET /v1/connect/metrics` | — | [appeeky-connect.md](integrations/appeeky-connect.md) |
-| ASC list apps | `GET /v1/connect/metrics/apps` | — | [appeeky-connect.md](integrations/appeeky-connect.md) |
-| ASC app detail (daily + countries) | `GET /v1/connect/metrics/apps/:appId` | — | [appeeky-connect.md](integrations/appeeky-connect.md) |
+| App metadata & lookup | `GET /v1/apps/:id` | `get_app` | [app-talks.md](integrations/app-talks.md) |
+| App intelligence (downloads, revenue) | `GET /v1/apps/:id/intelligence` | `get_app_intelligence` | [app-talks.md](integrations/app-talks.md) |
+| User reviews | `GET /v1/apps/:id/reviews` | `get_app_reviews` | [app-talks.md](integrations/app-talks.md) |
+| App keyword rankings | `GET /v1/apps/:id/keywords` | `get_app_keywords` | [app-talks.md](integrations/app-talks.md) |
+| Keyword rank trends | `GET /v1/apps/:id/keywords/trends` | `get_keyword_trends` | [app-talks.md](integrations/app-talks.md) |
+| Country rankings | `GET /v1/apps/:id/country-rankings` | `get_country_rankings` | [app-talks.md](integrations/app-talks.md) |
+| Screenshots | `GET /v1/apps/:id/screenshots` | — | [app-talks.md](integrations/app-talks.md) |
+| Competitor screenshots | `GET /v1/apps/:id/screenshots/competitors` | — | [app-talks.md](integrations/app-talks.md) |
+| Keyword search volume & difficulty | `GET /v1/keywords/metrics` | `get_keyword_metrics` | [app-talks-keywords.md](integrations/app-talks-keywords.md) |
+| Keyword suggestions | `GET /v1/keywords/suggestions` | `get_keyword_suggestions` | [app-talks-keywords.md](integrations/app-talks-keywords.md) |
+| Keyword rankings | `GET /v1/keywords/ranks` | `get_keyword_ranks` | [app-talks-keywords.md](integrations/app-talks-keywords.md) |
+| Keyword comparison | `GET /v1/keywords/compare` | `compare_keywords` | [app-talks-keywords.md](integrations/app-talks-keywords.md) |
+| Trending keywords | `GET /v1/keywords/trending` | `get_trending_keywords` | [app-talks-keywords.md](integrations/app-talks-keywords.md) |
+| ASO audit | — | `aso_full_audit` | [app-talks-aso.md](integrations/app-talks-aso.md) |
+| Metadata validation | — | `aso_validate_metadata` | [app-talks-aso.md](integrations/app-talks-aso.md) |
+| Metadata suggestions | — | `aso_suggest_metadata` | [app-talks-aso.md](integrations/app-talks-aso.md) |
+| Keyword opportunities | — | `aso_find_opportunities` | [app-talks-aso.md](integrations/app-talks-aso.md) |
+| Competitor ASO report | — | `aso_competitor_report` | [app-talks-aso.md](integrations/app-talks-aso.md) |
+| App search | `GET /v1/search` | `search_apps` | [app-talks.md](integrations/app-talks.md) |
+| Market movers (gainers/losers) | `GET /v1/market/movers` | `get_market_movers` | [app-talks-market.md](integrations/app-talks-market.md) |
+| Market activity feed | `GET /v1/market/activity` | `get_market_activity` | [app-talks-market.md](integrations/app-talks-market.md) |
+| Category charts | `GET /v1/categories/:id/top` | `get_category_top` | [app-talks-market.md](integrations/app-talks-market.md) |
+| Downloads to top | `GET /v1/categories/:id/downloads-to-top` | `get_downloads_to_top` | [app-talks-market.md](integrations/app-talks-market.md) |
+| Featured apps | `GET /v1/featured` | `get_featured_apps` | [app-talks-market.md](integrations/app-talks-market.md) |
+| New releases | `GET /v1/new-releases` | `get_new_releases` | [app-talks-market.md](integrations/app-talks-market.md) |
+| Discovery feed | `GET /v1/discover` | `discover` | [app-talks-market.md](integrations/app-talks-market.md) |
+| New #1 apps | `GET /v1/discover/new-number-1` | `get_new_number_1` | [app-talks-market.md](integrations/app-talks-market.md) |
+| ASC overview metrics | `GET /v1/connect/metrics` | — | [app-talks-connect.md](integrations/app-talks-connect.md) |
+| ASC list apps | `GET /v1/connect/metrics/apps` | — | [app-talks-connect.md](integrations/app-talks-connect.md) |
+| ASC app detail (daily + countries) | `GET /v1/connect/metrics/apps/:appId` | — | [app-talks-connect.md](integrations/app-talks-connect.md) |
 
 > **Note:** ASC Connect endpoints return **exact first-party data** from App Store Connect (not estimates). Requires connected ASC account (Indie plan+).
 
 ### Skill → Tool Mapping
 
-Which skills use which Appeeky tools:
+Which skills use which app-talks tools:
 
 | Skill | Primary Tools Used |
 |-------|-------------------|
@@ -90,7 +90,7 @@ Which skills use which Appeeky tools:
 | `app-preview-video` | `get_app` (existing video URL), competitor screenshots/videos |
 | `attribution-setup` | — (configuration skill, not data-driven) |
 | `custom-product-pages` | `get_app`, `get_app_intelligence` (per-CPP analysis post-launch in ASC) |
-| `app-rejection-recovery` | — (Apple/Google reviewer-facing, no Appeeky data) |
+| `app-rejection-recovery` | — (Apple/Google reviewer-facing, no app-talks data) |
 | `referral-program` | `get_app_intelligence` (organic vs referred install lift) |
 | `creator-ugc-marketing` | `get_app`, `get_app_reviews` (creator-driven sentiment), `search_apps` |
 | `web-to-app-funnel` | `get_app_intelligence` (web-driven install lift) |
@@ -102,6 +102,6 @@ Which skills use which Appeeky tools:
 | Tool | Purpose | Integration |
 |------|---------|-------------|
 | **App Store Connect** | Official Apple analytics, releases, IAP management | [app-store-connect.md](integrations/app-store-connect.md) |
-| **Appeeky Connect** | Exact ASC sales/revenue data synced into Appeeky | [appeeky-connect.md](integrations/appeeky-connect.md) |
+| **app-talks Connect** | Exact ASC sales/revenue data synced into app-talks | [app-talks-connect.md](integrations/app-talks-connect.md) |
 | **RevenueCat** | Subscription analytics, paywall A/B testing | [revenuecat.md](integrations/revenuecat.md) |
 | **Firebase** | In-app analytics, crash reporting, A/B testing | [firebase.md](integrations/firebase.md) |

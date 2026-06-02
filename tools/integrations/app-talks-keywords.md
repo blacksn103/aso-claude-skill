@@ -1,8 +1,8 @@
-# Appeeky — Keyword Intelligence
+# app-talks — Keyword Intelligence
 
 Keyword research, volume scoring, difficulty analysis, and competitive keyword tools.
 
-**Base URL:** `https://api.appeeky.com`
+**Base URL:** `https://api.app-talks.com`
 **Auth:** `X-API-Key` header (REST) or `Authorization: Bearer` (MCP)
 
 ## Endpoints
@@ -22,7 +22,7 @@ GET /v1/keywords/suggestions?term=meditation&country=us
 **Example:**
 ```bash
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/keywords/suggestions?term=meditation&country=us"
+  "https://api.app-talks.com/v1/keywords/suggestions?term=meditation&country=us"
 ```
 
 **Response:**
@@ -153,30 +153,30 @@ Content-Type: application/json
 ```bash
 # 1. Get suggestions from seed terms
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/keywords/suggestions?term=meditation&country=us"
+  "https://api.app-talks.com/v1/keywords/suggestions?term=meditation&country=us"
 
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/keywords/suggestions?term=mindfulness&country=us"
+  "https://api.app-talks.com/v1/keywords/suggestions?term=mindfulness&country=us"
 
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/keywords/suggestions?term=sleep+sounds&country=us"
+  "https://api.app-talks.com/v1/keywords/suggestions?term=sleep+sounds&country=us"
 
 # 2. Get metrics for top candidates
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/keywords/metrics?keyword=meditation+app&country=us"
+  "https://api.app-talks.com/v1/keywords/metrics?keyword=meditation+app&country=us"
 
 # 3. See who ranks for target keywords
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/keywords/ranks?keyword=meditation+app&country=us"
+  "https://api.app-talks.com/v1/keywords/ranks?keyword=meditation+app&country=us"
 
 # 4. Compare with top competitor
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/keywords/compare?appId1=YOUR_ID&appId2=COMPETITOR_ID&country=us"
+  "https://api.app-talks.com/v1/keywords/compare?appId1=YOUR_ID&appId2=COMPETITOR_ID&country=us"
 
 # 5. Track important keywords
 curl -X POST -H "X-API-Key: $KEY" -H "Content-Type: application/json" \
   -d '{"keyword":"meditation app","country":"us"}' \
-  "https://api.appeeky.com/v1/keywords/track"
+  "https://api.app-talks.com/v1/keywords/track"
 ```
 
 ### Find keyword opportunities (high volume, low difficulty)
@@ -196,15 +196,15 @@ Use the MCP tool `aso_find_opportunities` or manually:
 ```bash
 # Check current rankings
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/apps/$APP_ID/keywords?country=us"
+  "https://api.app-talks.com/v1/apps/$APP_ID/keywords?country=us"
 
 # Check trends for key terms
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/apps/$APP_ID/keywords/trends?keyword=meditation&country=us&days=30"
+  "https://api.app-talks.com/v1/apps/$APP_ID/keywords/trends?keyword=meditation&country=us&days=30"
 
 # Check what's trending (new opportunities?)
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/keywords/trending?country=us&days=7"
+  "https://api.app-talks.com/v1/keywords/trending?country=us&days=7"
 ```
 
 ## Credit Costs

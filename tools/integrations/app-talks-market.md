@@ -1,8 +1,8 @@
-# Appeeky — Market Intelligence
+# app-talks — Market Intelligence
 
 Category charts, featured apps, new releases, trending data, download estimates, and chart movement tracking.
 
-**Base URL:** `https://api.appeeky.com`
+**Base URL:** `https://api.app-talks.com`
 **Auth:** `X-API-Key` header (REST) or `Authorization: Bearer` (MCP)
 
 ## Endpoints
@@ -93,7 +93,7 @@ GET /v1/categories/:genreId/downloads-to-top?country=us&chart=top-free
 **Example:**
 ```bash
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/categories/6014/downloads-to-top?country=us&chart=top-free"
+  "https://api.app-talks.com/v1/categories/6014/downloads-to-top?country=us&chart=top-free"
 ```
 
 **Response:**
@@ -183,23 +183,23 @@ GET /v1/categories
 ```bash
 # 1. What's the competitive landscape?
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/categories/6013/top?country=us&chart=top-free&limit=10"
+  "https://api.app-talks.com/v1/categories/6013/top?country=us&chart=top-free&limit=10"
 
 # 2. How many downloads to compete?
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/categories/6013/downloads-to-top?country=us&chart=top-free"
+  "https://api.app-talks.com/v1/categories/6013/downloads-to-top?country=us&chart=top-free"
 
 # 3. What's trending?
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/keywords/trending?country=us&days=7"
+  "https://api.app-talks.com/v1/keywords/trending?country=us&days=7"
 
 # 4. Any recent launches in the space?
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/new-releases?country=us&maxDays=14"
+  "https://api.app-talks.com/v1/new-releases?country=us&maxDays=14"
 
 # 5. What's Apple featuring?
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/featured?country=us"
+  "https://api.app-talks.com/v1/featured?country=us"
 ```
 
 ### Track market position weekly
@@ -207,27 +207,27 @@ curl -H "X-API-Key: $KEY" \
 ```bash
 # Who's gaining and losing in your category?
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/market/movers?country=us&chart=top-free&genre=$GENRE_ID&limit=10"
+  "https://api.app-talks.com/v1/market/movers?country=us&chart=top-free&genre=$GENRE_ID&limit=10"
 
 # Full activity feed
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/market/activity?country=us&chart=top-free&genre=$GENRE_ID"
+  "https://api.app-talks.com/v1/market/activity?country=us&chart=top-free&genre=$GENRE_ID"
 
 # Your category chart position
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/apps/$APP_ID/country-rankings?chart=top-free"
+  "https://api.app-talks.com/v1/apps/$APP_ID/country-rankings?chart=top-free"
 
 # Downloads needed to move up
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/categories/$GENRE_ID/downloads-to-top?country=us"
+  "https://api.app-talks.com/v1/categories/$GENRE_ID/downloads-to-top?country=us"
 
 # New competitors entering the market
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/new-releases?country=us&maxDays=7"
+  "https://api.app-talks.com/v1/new-releases?country=us&maxDays=7"
 
 # Any new #1 apps in your category?
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/discover/new-number-1?country=us"
+  "https://api.app-talks.com/v1/discover/new-number-1?country=us"
 ```
 
 ## Credit Costs

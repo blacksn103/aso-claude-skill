@@ -114,7 +114,7 @@ Analytics.setUserProperty("feature_tier", forName: "power_user")
 
 ## When to Use Firebase vs Other Tools
 
-| Need | Firebase | App Store Connect | RevenueCat | Appeeky |
+| Need | Firebase | App Store Connect | RevenueCat | app-talks |
 |------|---------|-------------------|-----------|---------|
 | In-app event tracking | ✓ | ✗ | ✗ | ✗ |
 | Custom funnels | ✓ | ✗ | ✗ | ✗ |

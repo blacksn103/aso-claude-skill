@@ -86,7 +86,7 @@ Google Play indexes descriptions per language. Each locale is a fresh keyword op
 
 ## Keyword Research for Play Store
 
-Use Appeeky keyword tools, then adapt for Play:
+Use app-talks keyword tools, then adapt for Play:
 
 ```bash
 GET /v1/keywords/metrics?keywords=meditation,mindfulness,sleep sounds&country=us

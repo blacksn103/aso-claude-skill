@@ -1,16 +1,16 @@
-# Appeeky — App Store Connect Metrics
+# app-talks — App Store Connect Metrics
 
-Synced Sales and Trends data from your connected App Store Connect account — real downloads, revenue, IAPs, and subscriptions. No ASC credentials needed per request; data is synced nightly into Appeeky.
+Synced Sales and Trends data from your connected App Store Connect account — real downloads, revenue, IAPs, and subscriptions. No ASC credentials needed per request; data is synced nightly into app-talks.
 
-**Base URL:** `https://api.appeeky.com`
+**Base URL:** `https://api.app-talks.com`
 **Auth:** `X-API-Key` header (REST) or `Authorization: Bearer` (MCP)
 **Plan:** Indie or higher — 2 credits per request
 
-> **Requires:** Connect your ASC API key and Vendor Number in [appeeky.com → Settings → Integrations](https://appeeky.com). Data syncs nightly (and on manual sync). Up to 90 days of history.
+> **Requires:** Connect your ASC API key and Vendor Number in [app-talks.com → Settings → Integrations](https://app-talks.com). Data syncs nightly (and on manual sync). Up to 90 days of history.
 
-## Why Use This vs. Appeeky Estimates
+## Why Use This vs. app-talks Estimates
 
-| Data | Appeeky Connect | Appeeky Intelligence |
+| Data | app-talks Connect | app-talks Intelligence |
 |------|----------------|---------------------|
 | Downloads | **Exact** (from ASC) | Estimated |
 | Revenue | **Exact** (from ASC) | Estimated |
@@ -40,7 +40,7 @@ GET /v1/connect/metrics?from=YYYY-MM-DD&to=YYYY-MM-DD&appId=optional
 
 **Example:**
 ```bash
-curl "https://api.appeeky.com/v1/connect/metrics?from=2026-02-19&to=2026-03-21" \
+curl "https://api.app-talks.com/v1/connect/metrics?from=2026-02-19&to=2026-03-21" \
   -H "X-API-Key: $KEY"
 ```
 
@@ -114,7 +114,7 @@ GET /v1/connect/metrics/apps/:appId?from=YYYY-MM-DD&to=YYYY-MM-DD
 
 **Example:**
 ```bash
-curl "https://api.appeeky.com/v1/connect/metrics/apps/6759740679?from=2026-02-19&to=2026-03-21" \
+curl "https://api.app-talks.com/v1/connect/metrics/apps/6759740679?from=2026-02-19&to=2026-03-21" \
   -H "X-API-Key: $KEY"
 ```
 
@@ -132,11 +132,11 @@ curl "https://api.appeeky.com/v1/connect/metrics/apps/6759740679?from=2026-02-19
 ```bash
 # Overall portfolio
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/connect/metrics"
+  "https://api.app-talks.com/v1/connect/metrics"
 
 # Drill into a specific app
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/connect/metrics/apps/$APP_ID"
+  "https://api.app-talks.com/v1/connect/metrics/apps/$APP_ID"
 ```
 
 ### Trend analysis — compare two periods
@@ -144,17 +144,17 @@ curl -H "X-API-Key: $KEY" \
 ```bash
 # Current month
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/connect/metrics/apps/$APP_ID?from=2026-03-01&to=2026-03-21"
+  "https://api.app-talks.com/v1/connect/metrics/apps/$APP_ID?from=2026-03-01&to=2026-03-21"
 
 # Previous month (same window)
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/connect/metrics/apps/$APP_ID?from=2026-02-01&to=2026-02-21"
+  "https://api.app-talks.com/v1/connect/metrics/apps/$APP_ID?from=2026-02-01&to=2026-02-21"
 ```
 
 ### Top countries by downloads
 
 ```bash
 curl -H "X-API-Key: $KEY" \
-  "https://api.appeeky.com/v1/connect/metrics/apps/$APP_ID?from=2026-01-01"
+  "https://api.app-talks.com/v1/connect/metrics/apps/$APP_ID?from=2026-01-01"
 # Sort `countries[]` by downloads descending
 ```

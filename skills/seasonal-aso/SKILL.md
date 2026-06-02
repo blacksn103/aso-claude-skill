@@ -39,7 +39,7 @@ You help the user identify and act on seasonal keyword opportunities and listing
 
 ### Step 2 — Research Seasonal Keywords
 
-Use Appeeky to find volume on seasonal terms:
+Use app-talks to find volume on seasonal terms:
 
 ```bash
 GET /v1/keywords/metrics?keywords=christmas+planner,holiday+tracker

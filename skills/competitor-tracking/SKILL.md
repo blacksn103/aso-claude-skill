@@ -25,7 +25,7 @@ You set up and run ongoing competitor surveillance — catching metadata changes
 3. Ask: **How often do you want to review?** (weekly recommended)
 4. Ask: **What are you most concerned about?** (keywords, ratings, creative, pricing)
 
-Use Appeeky to identify competitors if unknown:
+Use app-talks to identify competitors if unknown:
 ```bash
 GET /v1/keywords/ranks?keyword=meditation&country=us&limit=10
 GET /v1/apps/:id/intelligence  # check competitors array
@@ -35,7 +35,7 @@ GET /v1/apps/:id/intelligence  # check competitors array
 
 ### Metadata Changes
 
-Check weekly using Appeeky:
+Check weekly using app-talks:
 ```bash
 GET /v1/apps/:id  # title, subtitle, description
 ```
@@ -135,11 +135,11 @@ Run a full `competitor-analysis` when:
 
 ### Manual (recommended for small teams)
 
-Set a calendar reminder. Run the Appeeky API calls above. Fill the template.
+Set a calendar reminder. Run the app-talks API calls above. Fill the template.
 
 ### Semi-automated
 
-Build a script that calls Appeeky weekly and diffs results:
+Build a script that calls app-talks weekly and diffs results:
 
 ```bash
 #!/bin/bash
@@ -148,14 +148,14 @@ KEY="apk_your_key"
 
 for APP_ID in "${APPS[@]}"; do
   echo "=== $APP_ID ==="
-  curl -s "https://api.appeeky.com/v1/apps/$APP_ID" \
+  curl -s "https://api.app-talks.com/v1/apps/$APP_ID" \
     -H "X-API-Key: $KEY" | jq '.data | {title, subtitle, rating, reviewCount}'
 done
 ```
 
 Store results weekly and diff with the previous week's output.
 
-### Appeeky MCP (in Claude/Cursor)
+### app-talks MCP (in Claude/Cursor)
 
 Ask your agent each Monday:
 ```

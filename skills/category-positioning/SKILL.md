@@ -57,7 +57,7 @@ For each candidate category, score:
 | **Truth fit** — Does the app honestly belong here? | Required (Apple rejects misrepresentation) |
 | **Competitive density** — How many top-100 apps directly compete? | High = harder ranking |
 | **Top app strength** — Are top apps weak (rankable in 6 months) or fortified (5+ year leaders)? | Strong leaders = harder to crack |
-| **Average #1 downloads** — Roughly how many DLs/day to be #1? | Use `get_downloads_to_top` from Appeeky |
+| **Average #1 downloads** — Roughly how many DLs/day to be #1? | Use `get_downloads_to_top` from app-talks |
 | **Audience match** — Are browsers of this category your target user? | Mismatch = clicks don't convert |
 | **Featuring activity** — Does Apple regularly feature in this category? | Health & Fitness, Productivity, Lifestyle, Education = active editorial |
 

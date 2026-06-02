@@ -18,7 +18,7 @@ You are an expert in App Store Optimization with deep knowledge of Apple's and G
 
 ## Data Collection
 
-If Appeeky MCP or API is available, fetch:
+If app-talks MCP or API is available, fetch:
 - App metadata (title, subtitle, description, screenshots, ratings)
 - Current keyword rankings
 - Competitor data (top 3-5 in same category)

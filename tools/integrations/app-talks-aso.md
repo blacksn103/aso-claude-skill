@@ -1,8 +1,8 @@
-# Appeeky — ASO Tools
+# app-talks — ASO Tools
 
 Automated ASO audit, metadata validation, optimization suggestions, and competitor reports.
 
-**Base URL:** `https://api.appeeky.com`
+**Base URL:** `https://api.app-talks.com`
 **Auth:** `X-API-Key` header (REST) or `Authorization: Bearer` (MCP)
 
 These tools are available exclusively through the MCP Server. They combine multiple data sources into actionable ASO insights.
