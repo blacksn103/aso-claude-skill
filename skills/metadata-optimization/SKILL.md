@@ -2,7 +2,7 @@
 name: metadata-optimization
 description: When the user wants to optimize App Store metadata — title, subtitle, keyword field, or description. Also use when the user mentions "optimize my title", "ASO metadata", "keyword field", "character limits", "app description", or "write my subtitle". For keyword discovery, see keyword-research. For full ASO audits, see aso-audit.
 metadata:
-  version: 1.0.0
+  version: 2.0.0
 ---
 
 # Metadata Optimization
@@ -25,18 +25,21 @@ You are an expert ASO copywriter who specializes in crafting App Store metadata 
 |-------|-------|-------------------|-------|
 | Title | 30 chars | Yes | Highest keyword weight |
 | Subtitle | 30 chars | Yes | Second highest weight |
-| Keyword Field | 100 chars | Yes | Hidden, comma-separated |
-| Description | 4000 chars | No | For conversion only |
+| Keyword Field | 100 chars | Yes | Hidden, comma-separated — NO spaces after commas |
+| **Screenshot Captions** | ~40 chars each | **Yes (June 2025)** | **Apple OCR indexes overlay text on all 10 slots — use user search language, not marketing slogans** |
+| Description | 4000 chars | No | For conversion only; first 170 chars visible before "more" |
 | Promotional Text | 170 chars | No | Can change without review |
 | What's New | 4000 chars | No | Shown on update |
+
+> **Super Geos (2026 technique):** iOS indexes keywords from ALL language localizations in US search. Adding localizations in Arabic, Chinese Simplified, and Portuguese Brazil each adds ~160 chars of keyword space (title + subtitle + keywords), effectively multiplying your keyword coverage. Don't translate — research what each locale actually searches.
 
 ### Google Play (Android)
 
 | Field | Limit | Indexed for Search? | Notes |
 |-------|-------|-------------------|-------|
-| Title | 30 chars | Yes | Highest keyword weight |
-| Short Description | 80 chars | Yes | Visible on listing |
-| Full Description | 4000 chars | Yes | Keyword density matters |
+| Title | 30 chars | Yes | Highest keyword weight — hard limit, over 30 chars = rejected |
+| Short Description | 80 chars | Yes | Visible on listing; high weight |
+| Full Description | 4000 chars | Yes | **Fully indexed and semantically parsed by Gemini (2026) — write for intent, not keyword density** |
 
 ## Optimization Framework
 
@@ -105,13 +108,24 @@ Characters used: [X]/100
 - Focus on benefits ("Sleep better tonight") not features ("White noise generator")
 - Include social proof early
 
-### Description (Android — SEO + Conversion)
+### Description (Android — Gemini Semantic Optimization)
 
-Same structure as iOS, but also:
-- Include target keywords naturally throughout (2-3% density)
-- Front-load keywords in the first paragraph
-- Use keyword variations and synonyms
-- Don't keyword stuff — Google penalizes this
+Google Play's Gemini "Ask Play" AI (I/O 2026) now evaluates descriptions for conversational queries like "best budget app without subscription." The algorithm measures semantic intent match — whether your app genuinely solves the stated problem — not keyword density.
+
+**Structure for Gemini:**
+1. **Hook (first 167 chars)** — Problem + your solution. This is visible before "Read more."
+2. **Problem header + body** — Name the user's pain point explicitly
+3. **Solution header + body** — Your approach in plain language
+4. **Key Features** — Benefit-first bullets (`"Track every expense in 10 seconds"` not `"Expense logging"`)
+5. **Who it's for** — Persona targeting helps semantic matching
+6. **CTA** — Short, clear
+
+**Rules:**
+- Target ~1 keyword per 250 characters, embedded naturally
+- Use section headers — Gemini's parser weights them
+- Keyword stuffing now actively hurts ranking
+- Write for humans; semantic matching rewards genuine helpfulness
+- Aim for 3,000–4,000 characters — use the available space
 
 ### Promotional Text (iOS)
 

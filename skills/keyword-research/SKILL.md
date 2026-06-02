@@ -2,7 +2,7 @@
 name: keyword-research
 description: When the user wants to discover, evaluate, or prioritize App Store keywords. Also use when the user mentions "keyword research", "find keywords", "search volume", "keyword difficulty", "keyword ideas", or "what keywords should I target". For implementing keywords into metadata, see metadata-optimization. For auditing current keyword performance, see aso-audit.
 metadata:
-  version: 1.0.0
+  version: 2.0.0
 ---
 
 # Keyword Research
@@ -124,13 +124,39 @@ Keyword Field (100):  [remaining keywords, comma-separated]
 2. Keywords to start tracking
 3. Content/feature opportunities based on keyword demand
 
+## 2026 Keyword Strategy Additions
+
+### Super Geos (iOS — Major Multiplier)
+
+iOS indexes keywords from ALL language localizations in US App Store search. Each active locale contributes its own title (30) + subtitle (30) + keyword field (100) = 160 chars to US English search indexing.
+
+**High-impact locales:** Arabic, Chinese Simplified, Chinese Traditional, Portuguese Brazil.
+
+Instead of 160 chars (US only), you can reach 640+ chars of indexed keyword space with 3 additional localizations. Don't just translate — research what users in each locale actually search for.
+
+**How to implement:** App Store Connect → Store Listings → Select locale → Fill in keyword fields.
+
+### Screenshot Captions as Keyword Fields (iOS, June 2025)
+
+Apple OCR now indexes text overlaid on screenshots. All 10 screenshot caption slots are effectively keyword fields. When recommending keyword placements, always include screenshot captions as a target surface. Captions must use user search language, not marketing copy.
+
+### Intent Clusters Over Individual Keywords (Google Play, 2026)
+
+With Gemini "Ask Play," Google Play evaluates apps by semantic intent match, not keyword density. Organize keyword recommendations by **intent cluster** (e.g., "Sleep," "Anxiety Relief," "Focus"). An app that clearly answers the "anxiety relief" cluster semantically outranks one with more keyword repetition.
+
+### Long-Tail Priority
+
+Head terms are dominated by well-funded competitors bidding on Apple Search Ads. Long-tail terms have lower competition, higher install intent, and are more winnable organically. In keyword scoring, weight ranking feasibility more heavily for competitive categories.
+
 ## Tips for the User
 
 - **Don't repeat keywords** across title, subtitle, and keyword field — Apple indexes each field separately
 - **Use singular forms** — Apple automatically indexes both singular and plural
 - **No spaces after commas** in the keyword field — save characters
 - **Avoid "app" and category names** — Apple already knows your category
-- **Update quarterly** — Search trends change with seasons and culture
+- **Screenshot captions are keyword fields on iOS** (June 2025) — include them in keyword placement plan
+- **Super Geos**: Arabic, Chinese Simplified, Portuguese Brazil localizations each add ~160 chars of keyword space
+- **Update every 4 weeks (iOS) / 4–6 weeks (Android)** based on ranking data
 - **Track weekly** — Monitor rank changes to measure impact
 
 ## Related Skills

@@ -2,7 +2,7 @@
 name: screenshot-optimization
 description: When the user wants to design, optimize, or evaluate App Store screenshots and preview videos. Also use when the user mentions "screenshots", "app preview", "product page design", "screenshot design", "creative assets", or "what should my screenshots show". For A/B testing screenshots, see ab-test-store-listing. For full ASO audit, see aso-audit.
 metadata:
-  version: 1.0.0
+  version: 2.0.0
 ---
 
 # Screenshot Optimization
@@ -16,6 +16,24 @@ You are an expert in App Store creative optimization with deep knowledge of what
 3. Ask for **target audience** — who is browsing the App Store for this?
 4. Ask for **top 3 features** they want to highlight
 5. Ask if they have a **designer** or need guidance for DIY
+
+## ⚡ 2026 Critical Update: Screenshot Captions Are Now Ranked
+
+**Since June 2025, Apple OCR indexes the text overlaid on screenshots as a ranking signal.** This is one of the most significant ASO changes in years.
+
+Every screenshot caption that says "All-in-one solution", "Simple & Beautiful", or "Start Today" is wasted keyword real estate. Captions must now serve double duty: convert the user AND rank for search queries.
+
+**New caption writing rule:** Write every caption as if it were a search query a user would type.
+- ❌ "Everything you need in one place"
+- ✅ "Track calories and macros automatically"
+- ❌ "Your Health, Your Way"
+- ✅ "Weight loss tracker with BMI calculator"
+
+**Search results exposure:** On iOS, the first **2** screenshots (not 3) appear directly inline in search results without the user tapping through. These two slots determine tap-through rate before a user ever sees your product page.
+
+Apply this to every caption recommendation in this skill.
+
+---
 
 ## Screenshot Psychology
 
@@ -71,11 +89,15 @@ Each screenshot = one feature with a clear benefit headline.
 
 | Do | Don't |
 |----|-------|
-| Benefit-driven headlines | Feature names ("Push Notifications") |
+| User search language ("Calorie counter & food diary") | Vague marketing copy ("All-in-one solution") |
+| Specific feature + benefit in one phrase | Generic superlatives ("Simple. Powerful. Beautiful.") |
+| Benefit-driven headlines | Feature names without context ("Push Notifications") |
 | 4-6 words per headline | Long paragraphs |
-| Large, readable font (min 60px) | Small text that's unreadable |
+| Large, readable font (min 60px) for OCR legibility | Small text that's unreadable (also not indexed reliably by OCR) |
 | High contrast text | Text over busy backgrounds |
 | Consistent font and style | Mixed fonts and sizes |
+
+> **OCR note:** Minimum ~28pt font at export resolution ensures Apple's OCR reliably reads and indexes caption text.
 
 ### Visual Design
 
